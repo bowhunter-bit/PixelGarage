@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PixelGarage: picture editor for FiveM textures</title>
+<meta name="description" content="A free layered picture editor for Windows that turns your art into FiveM / GTA V textures, with a 3D view you can paint on.">
+<meta property="og:title" content="PixelGarage">
+<meta property="og:description" content="Free Windows picture editor for FiveM textures, with a 3D view you can paint on.">
+<meta property="og:image" content="https://bowhunter-bit.github.io/PixelGarage/editor.png">
+<link rel="icon" href="logo.png">
+<style>
+:root { --bg: #121316; --card: #1b1c1f; --line: #2c2e34; --text: #f2f2f3; --soft: #a9adb6; --hot: #ff8a1a; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.6 "Segoe UI", system-ui, sans-serif; }
+main { max-width: 1120px; margin: 0 auto; padding: 0 24px 72px; }
+.top { display: grid; grid-template-columns: 172px 1fr; gap: 36px; align-items: center; padding: 72px 0 48px; }
+.top img { width: 172px; height: 172px; }
+h1 { margin: 0; font-size: 56px; line-height: 1.05; font-weight: 700; letter-spacing: -1px; }
+.lead { margin: 12px 0 24px; max-width: 34em; font-size: 20px; line-height: 1.5; color: var(--soft); }
+.get { display: inline-block; padding: 15px 30px; border-radius: 10px; background: var(--hot); color: #17181b; font-size: 18px; font-weight: 700; text-decoration: none; }
+.get:hover, .get:focus-visible { background: #ffa347; }
+.get + span { margin-left: 18px; color: var(--soft); font-size: 15px; }
+figure { margin: 0; } figure img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 12px; }
+figcaption { margin-top: 10px; color: var(--soft); font-size: 15px; }
+h2 { margin: 72px 0 20px; font-size: 30px; line-height: 1.2; }
+.steps { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center; }
+ol, ul { margin: 0; padding-left: 1.2em; } li { margin: 0 0 12px; } li::marker { color: var(--hot); font-weight: 700; }
+.warn { margin-top: 20px; padding: 16px 20px; border-radius: 10px; background: var(--card); border: 1px solid var(--line); font-size: 16px; }
+.does { display: grid; grid-template-columns: 1fr 1fr; gap: 12px 48px; } .does p { margin: 0; padding: 14px 0; border-top: 1px solid var(--line); color: var(--soft); } .does b { display: block; color: var(--text); font-size: 18px; }
+footer { margin-top: 72px; padding-top: 24px; border-top: 1px solid var(--line); color: var(--soft); font-size: 14px; }
+a { color: var(--hot); }
+@media (max-width: 760px) { .top { grid-template-columns: 1fr; padding-top: 40px; } .top img { width: 112px; height: 112px; } h1 { font-size: 42px; } .steps, .does { grid-template-columns: 1fr; } .get + span { display: block; margin: 12px 0 0; } h2 { margin-top: 52px; } }
+</style>
+</head>
+<body>
+<main>
+  <header class="top">
+    <img src="logo.png" alt="">
+    <div>
+      <h1>PixelGarage</h1>
+      <p class="lead">A picture editor for Windows that turns your art into FiveM textures. Paint on the flat picture or right on the 3D model, then export it ready for your server.</p>
+      <a class="get" href="https://github.com/bowhunter-bit/PixelGarage/releases/latest/download/PixelGarage-Setup.exe">Download for Windows</a><span>Free. Windows 10 or 11, 64-bit. About 2 MB.</span>
+    </div>
+  </header>
+  <figure><img src="editor.png" width="1600" height="900" alt="The editor with a shirt texture on the left and the same shirt in 3D on the right"><figcaption>The flat texture on the left, the same texture on a practice shirt in 3D on the right.</figcaption></figure>
+
+  <h2>Install it</h2>
+  <div class="steps">
+    <div>
+      <ol>
+        <li>Download the setup file and double-click it.</li>
+        <li>Click <b>Install</b>. It needs no admin password.</li>
+        <li>Open PixelGarage from your desktop or the Start menu.</li>
+      </ol>
+      <div class="warn"><b>If Windows says "Windows protected your PC":</b> that happens with new apps that don't have a paid signing certificate, and this one doesn't. Click <b>More info</b>, then <b>Run anyway</b>.</div>
+    </div>
+    <img src="setup.png" width="566" height="297" style="max-width:100%;height:auto;border-radius:10px;border:1px solid var(--line)" alt="The setup window with an Install button">
+  </div>
+
+  <h2>What it does</h2>
+  <div class="does">
+    <p><b>Opens game files directly</b>Edit a texture inside a .ytd and save it back. Everything else in the file stays as it was.</p>
+    <p><b>Shows vehicles in full color</b>Drop a .yft on the window and it finds the matching .ytd in the same folder.</p>
+    <p><b>Paints on the model</b>Brush, erase or fill right on the 3D view. The flat texture updates as you go.</p>
+    <p><b>Makes the server folder for you</b>One export gives you a resource with its fxmanifest.lua and stream folder.</p>
+    <p><b>Works in layers</b>Text, shapes, logos, masks, blend modes, outlines, shadows and adjustments. PSD files keep their layers.</p>
+    <p><b>Starts from real fabrics</b>Denim, leather, plaid, quilted, sports mesh and more, built in.</p>
+  </div>
+
+  <h2>Export for FiveM</h2>
+  <figure><img src="export.png" width="1600" height="900" loading="lazy" alt="The Export for FiveM window with its three choices"></figure>
+
+  <footer>Your files stay on your PC. Questions and bug reports: <a href="https://github.com/bowhunter-bit/PixelGarage/issues">Issues on GitHub</a>.<br>Original software, not made by, endorsed by or affiliated with Adobe, Rockstar Games / Take-Two or Cfx.re. Those names only say which files it works with.</footer>
+</main>
+</body>
+</html>
