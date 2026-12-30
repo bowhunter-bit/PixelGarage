@@ -20,20 +20,26 @@ To update, run the newest setup file over the old one. Your settings stay. To re
 | I want to...                | Do this                                                                                   |
 | --------------------------- | ----------------------------------------------------------------------------------------- |
 | Start a FiveM texture       | Welcome screen > pick a size (billboard, livery, clothing...)                              |
-| Edit a texture in a `.ytd`  | **Open a FiveM texture**, change it, then **Export for FiveM** > "Save back into..."       |
-| Edit a picture packed inside a model | Open the `.yft`, `.ydr` or `.ydd`, click **Textures**, change it, export it back     |
+| Edit clothes, a vehicle, a prop or a sign | Open its game file, paint, then click **Put it in the game**. It shows which file your picture goes into and keeps the original |
+| Edit a picture packed inside a model | Open the `.yft`, `.ydr` or `.ydd`, click **Textures**, change it, then **Put it in the game** |
+| Undo what I put in the game | Click **Put the originals back** in the window that opens after saving. They also stay in the `.zip` next to the folder |
 | Get a whole bike, car or clothing folder ready | **Open a whole resource**: it checks the folder, fixes the manifest, and saves it for your server |
 | See a vehicle or clothing   | Drag its `.yft`, `.ydd` or `.ydr` onto the window. It finds the matching `.ytd` in the same folder |
+| See it without a server     | Open the **3D view**. No server of your own is needed                                     |
+| Show it to somebody         | **Save video** in the 3D view makes an `.mp4` of the model turning around once             |
 | Paint right on the model    | Open one of its textures, then brush on the 3D view                                       |
 | Add a logo or words         | **Add a picture** or **Add text**                                                         |
 | Cut out a background        | **Remove background**                                                                     |
 | Start from a fabric         | **Fabrics**: denim, leather, plaid, quilted, sports mesh and more                         |
-| Get it onto a server        | **Export for FiveM** > "Ready-to-use server resource" makes the whole folder for you       |
+| Get it onto a server        | Send the server owner the `.zip` it makes, together with the steps from "Copy these steps" |
+| Make a new server folder    | **Export for FiveM** > "Ready-to-use server resource" makes the whole folder for you       |
 | Cover a sign of the game    | **Export for FiveM** > "Swap a game texture by name"                                      |
 | Make a loading screen       | Start from "Loading screen", then **Export for FiveM**                                     |
 | Find anything               | **Ctrl+K** and type what you want                                                         |
 
 Help > **Take the Tour** shows you around in a minute. Used to Photoshop? The usual shortcuts work. Turn **Beginner mode** off (top right) for every option.
+
+![Picking which color of a shirt the picture goes into, with the exact file name shown](docs/game.png)
 
 ![A shirt resource with four things found and buttons to fix them](docs/resource.png)
 
@@ -42,14 +48,15 @@ Help > **Take the Tour** shows you around in a minute. Used to Photoshop? The us
 ## Files
 
 - **Opens:** PNG, JPG, WebP, GIF, BMP, PSD (with layers), DDS, YTD, 3D models (YFT, YDR, YDD, OBJ, GLB), and FiveM resources as a folder or ZIP
-- **Saves:** PNG, JPG, WebP, PSD (with layers), DDS, YTD, textures inside YFT / YDR / YDD, and ready-to-use FiveM resources (folder or ZIP)
+- **Saves:** PNG, JPG, WebP, PSD (with layers), DDS, YTD, textures inside YFT / YDR / YDD, ready-to-use FiveM resources (folder or ZIP), and MP4 videos of the 3D view
 
 ## Good to know
 
 - Your files stay on your PC. The app goes online only when you open the "Free online library" of fabrics (public-domain textures from Poly Haven). Setup goes online only if your PC is missing Microsoft WebView2, and it asks first.
 - **Open a whole resource** checks the manifest, missing or misnamed files, broken settings files, file types and sizes. It can't test anything in the game, and it doesn't write the settings of a brand-new vehicle.
 - The 3D view is for painting and checking textures. It doesn't change a model's shape; use Blender for that.
-- Vehicles have been tested with motorcycles. Cars and clothing should work but haven't had much testing yet, so reports help.
+- Tested in the app with motorcycles, a car and clothing tops. Not tested on a live server yet, so reports help.
+- Before it changes a game file, it puts the original into a `.zip` next to the folder. Keep your own copy of anything important too.
 - A vehicle's paint color isn't stored in its game file. **Colors** changes it for viewing only, and shine is a close guess at the game's look.
 - It can't open `.rpf` archives. Take the files out with OpenIV or CodeWalker first.
 - BC7 textures open fine but are saved as DXT1 or DXT5.
