@@ -8,7 +8,8 @@
 ## What is free and what is $15
 
 - **Free:** painting, layers, the 3D view, opening any file, projects, PNG / JPG / WebP / PSD, videos of the 3D view, and putting the originals back.
-- **$15, one time:** saving into FiveM files. That is **Put it in the game**, **Export for FiveM** and saving a whole resource. It is not a subscription.
+- **Free to try:** **Put it in the game** really works, as often as you like, with a see-through PixelGarage mark over the picture.
+- **$15, one time:** the same without the mark, plus **Export for FiveM** and saving a whole resource. It is not a subscription.
 
 [Get a key](https://gumroad.com/l/mxobg), then open **Help > Enter Unlock Key** in PixelGarage and paste it. One key is for one person, on up to 5 of their own PCs. It needs internet once, when you type the key.
 
@@ -20,12 +21,13 @@
 **Windows may show "Windows protected your PC".** That happens with new apps that don't have a paid signing certificate, and this one doesn't.
 Click **More info**, then **Run anyway**. Only do that with a copy from this page.
 
-To update, run the newest setup file over the old one. Your settings stay. To remove it: Settings > Apps > PixelGarage > Uninstall.
+**Updates come by themselves** from version 1.10.0 on: the new version is fetched in the background and goes in when you close PixelGarage. You can switch that off under Help > Updates. **Have 1.9.1 or older? Download and run the setup file once more,** and after that it keeps itself up to date. Your settings and your key stay. To remove it: Settings > Apps > PixelGarage > Uninstall.
 
 ## What you can do
 
 | I want to...                | Do this                                                                                   |
 | --------------------------- | ----------------------------------------------------------------------------------------- |
+| Find my game files          | **My game files** looks for GTA V, FiveM and every car, clothes, sign and mod file on your PC and lists them |
 | Start a FiveM texture       | Welcome screen > pick a size (billboard, livery, clothing...)                              |
 | Edit clothes, a vehicle, a prop or a sign | Open its game file, paint, then click **Put it in the game**. It shows which file your picture goes into and keeps the original |
 | Edit a picture packed inside a model | Open the `.yft`, `.ydr` or `.ydd`, click **Textures**, change it, then **Put it in the game** |
@@ -54,23 +56,23 @@ Help > **Take the Tour** shows you around in a minute. Used to Photoshop? The us
 
 ## Files
 
-- **Opens:** PNG, JPG, WebP, GIF, BMP, PSD (with layers), DDS, YTD, 3D models (YFT, YDR, YDD, OBJ, GLB), and FiveM resources as a folder or ZIP
+- **Opens:** PNG, JPG, WebP, GIF, BMP, PSD (with layers), DDS, YTD, 3D models (YFT, YDR, YDD, OBJ, GLB), FiveM resources as a folder or ZIP, and mod archives (RPF) that their maker left open
 - **Saves:** PNG, JPG, WebP, PSD (with layers), DDS, YTD, textures inside YFT / YDR / YDD, ready-to-use FiveM resources (folder or ZIP), and MP4 videos of the 3D view
 
 ## Good to know
 
-- Your files stay on your PC. The app goes online only when you open the "Free online library" of fabrics (public-domain textures from Poly Haven), and once when you type an unlock key, to check it with the shop (Gumroad). Setup goes online only if your PC is missing Microsoft WebView2, and it asks first.
+- Your files stay on your PC. The app goes online only when you open the "Free online library" of fabrics (public-domain textures from Poly Haven), once when you type an unlock key, to check it with the shop (Gumroad), and when it starts, to ask this page whether there is a newer version. Nothing about you or your files is sent. Setup goes online only if your PC is missing Microsoft WebView2, and it asks first.
 - **Open a whole resource** checks the manifest, missing or misnamed files, broken settings files, file types and sizes. It can't test anything in the game, and it doesn't write the settings of a brand-new vehicle.
 - The 3D view is for painting and checking textures. It doesn't change a model's shape; use Blender for that.
 - Tested in the app with motorcycles, a car and clothing tops. Not tested on a live server yet, so reports help.
 - Before it changes a game file, it puts the original into a `.zip` next to the folder. Keep your own copy of anything important too.
 - A vehicle's paint color isn't stored in its game file. **Colors** changes it for viewing only, and shine is a close guess at the game's look.
-- It can't open `.rpf` archives. Take the files out with OpenIV or CodeWalker first.
+- The archives of the game itself (`.rpf`) are locked, and PixelGarage leaves them alone. Take a file out with OpenIV or CodeWalker first; Help > Where Are My Game Files shows how.
 - BC7 textures open fine but are saved as DXT1 or DXT5.
 
 ## Found a bug?
 
-Open the **Issues** tab and say what you did, what you expected and what happened.
+In PixelGarage, open **Help > Report a Bug or Share an Idea**. It fills in the form for you. Or use the **Issues** tab here. No GitHub account? Answer the receipt email of your key.
 
 ---
 
