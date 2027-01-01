@@ -1,9 +1,16 @@
 <p align="center"><img src="docs/logo.png" width="128" alt=""></p>
 <h1 align="center">PixelGarage</h1>
 <p align="center">A layered picture editor for Windows that turns your art straight into FiveM / GTA V textures.<br>Made easy for beginners, with a 3D view you can paint on.</p>
-<p align="center"><b><a href="../../releases/latest/download/PixelGarage-Setup.exe">Download PixelGarage for Windows</a></b><br>Free. Windows 10 or 11, 64-bit. About 2 MB.</p>
+<p align="center"><b><a href="../../releases/latest/download/PixelGarage-Setup.exe">Download PixelGarage for Windows</a></b><br>Free to try. $5 once unlocks saving into FiveM files. Windows 10 or 11, 64-bit. About 2 MB.</p>
 
 ![The editor with a shirt texture on the left and the same shirt in 3D on the right](docs/editor.png)
+
+## What is free and what is $5
+
+- **Free:** painting, layers, the 3D view, opening any file, projects, PNG / JPG / WebP / PSD, videos of the 3D view, and putting the originals back.
+- **$5, one time:** saving into FiveM files. That is **Put it in the game**, **Export for FiveM** and saving a whole resource. It is not a subscription.
+
+[Get a key](https://gumroad.com/l/mxobg), then open **Help > Enter Unlock Key** in PixelGarage and paste it. One key is for one person, on up to 5 of their own PCs. It needs internet once, when you type the key.
 
 ## Install it
 
@@ -52,7 +59,7 @@ Help > **Take the Tour** shows you around in a minute. Used to Photoshop? The us
 
 ## Good to know
 
-- Your files stay on your PC. The app goes online only when you open the "Free online library" of fabrics (public-domain textures from Poly Haven). Setup goes online only if your PC is missing Microsoft WebView2, and it asks first.
+- Your files stay on your PC. The app goes online only when you open the "Free online library" of fabrics (public-domain textures from Poly Haven), and once when you type an unlock key, to check it with the shop (Gumroad). Setup goes online only if your PC is missing Microsoft WebView2, and it asks first.
 - **Open a whole resource** checks the manifest, missing or misnamed files, broken settings files, file types and sizes. It can't test anything in the game, and it doesn't write the settings of a brand-new vehicle.
 - The 3D view is for painting and checking textures. It doesn't change a model's shape; use Blender for that.
 - Tested in the app with motorcycles, a car and clothing tops. Not tested on a live server yet, so reports help.
