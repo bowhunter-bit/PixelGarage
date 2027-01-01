@@ -1,0 +1,19 @@
+name: Something is broken
+description: Tell us what went wrong. PixelGarage can fill this in for you (Help > Report a Bug).
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "Everybody can read this page. Leave out your unlock key, your email address and anything private."
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: PixelGarage fills this in by itself. Otherwise, the version is under Help > About.
