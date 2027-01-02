@@ -14,6 +14,8 @@
 
 ![The editor with a shirt texture on the left and the same shirt in 3D on the right](docs/editor.png)
 
+![The Models window with shirts, signs and an oil drum as pictures to click](docs/models.png)
+
 ## What is free and what is $15
 
 - **Free:** painting, layers, the 3D view, opening any file, projects, PNG / JPG / WebP / PSD, videos of the 3D view, and putting the originals back.
