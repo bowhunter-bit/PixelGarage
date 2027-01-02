@@ -1,7 +1,16 @@
 <p align="center"><img src="docs/logo.png" width="128" alt=""></p>
 <h1 align="center">PixelGarage</h1>
 <p align="center">A layered picture editor for Windows that turns your art straight into FiveM / GTA V textures.<br>Made easy for beginners, with a 3D view you can paint on.</p>
-<p align="center"><b><a href="../../releases/latest/download/PixelGarage-Setup.exe">Download PixelGarage for Windows</a></b><br>Free to try. $15 once unlocks saving into FiveM files. Windows 10 or 11, 64-bit. About 2 MB.</p>
+<p align="center"><b><a href="../../releases/latest/download/PixelGarage-Setup.exe">Download PixelGarage for Windows</a></b><br>Free to try. $15 once unlocks saving into FiveM files. Windows 10 or 11, 64-bit. About 3.5 MB.</p>
+
+<p align="center"><a href="https://bowhunter-bit.github.io/PixelGarage/"><img src="docs/demo.jpg" width="760" alt="A painted shirt in 3D: your own clothes in FiveM, in 30 seconds"></a><br><a href="https://bowhunter-bit.github.io/PixelGarage/">Watch the 30-second video</a></p>
+
+## New in 1.11
+
+- **Models:** the shirts, cars, bikes, signs and props you downloaded or made, in one place, with categories and a search. Type "shirt", click one, and it opens with its texture, ready to paint. The game's own models are locked, so they only show up once you take them out with CodeWalker or OpenIV.
+- **A T-shirt to start with:** no files yet? A 3D T-shirt comes with the app.
+- **Real light in the 3D view:** soft shadows and real shading, also in the videos you save.
+- **Saving stays quick** while the window is minimized or covered.
 
 ![The editor with a shirt texture on the left and the same shirt in 3D on the right](docs/editor.png)
 
@@ -27,6 +36,7 @@ Click **More info**, then **Run anyway**. Only do that with a copy from this pag
 
 | I want to...                | Do this                                                                                   |
 | --------------------------- | ----------------------------------------------------------------------------------------- |
+| Pick something to paint     | **Models** shows the shirts, cars, bikes, signs and props on your PC, sorted by what they are. Search, click one, paint |
 | Find my game files          | **My game files** looks for GTA V, FiveM and every car, clothes, sign and mod file on your PC and lists them |
 | Start a FiveM texture       | Welcome screen > pick a size (billboard, livery, clothing...)                              |
 | Edit clothes, a vehicle, a prop or a sign | Open its game file, paint, then click **Put it in the game**. It shows which file your picture goes into and keeps the original |
@@ -34,7 +44,7 @@ Click **More info**, then **Run anyway**. Only do that with a copy from this pag
 | Undo what I put in the game | Click **Put the originals back** in the window that opens after saving. They also stay in the `.zip` next to the folder |
 | Get a whole bike, car or clothing folder ready | **Open a whole resource**: it checks the folder, fixes the manifest, and saves it for your server |
 | See a vehicle or clothing   | Drag its `.yft`, `.ydd` or `.ydr` onto the window. It finds the matching `.ytd` in the same folder |
-| See it without a server     | Open the **3D view**. No server of your own is needed                                     |
+| See it without a server     | Open the **3D view**, with real light and shadows. No server of your own is needed |
 | Show it to somebody         | **Save video** in the 3D view makes an `.mp4` of the model turning around once             |
 | Paint right on the model    | Open one of its textures, then brush on the 3D view                                       |
 | Add a logo or words         | **Add a picture** or **Add text**                                                         |
