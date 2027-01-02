@@ -22,6 +22,7 @@ h1 { margin: 0; font-size: 56px; line-height: 1.05; font-weight: 700; letter-spa
 .get:hover, .get:focus-visible { background: #ffa347; }
 .get + span { margin-left: 18px; color: var(--soft); font-size: 15px; }
 figure { margin: 0; } figure img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 12px; }
+.film { margin-bottom: 40px; } .film div { position: relative; } #play { position: absolute; left: 50%; top: 50%; width: 92px; height: 92px; margin: -46px 0 0 -46px; padding: 0; border: 0; border-radius: 50%; background: var(--hot); color: #17181b; cursor: pointer; box-shadow: 0 6px 28px rgba(0, 0, 0, .55); } #play[hidden] { display: none; } #play svg { display: block; margin: auto; } #play:hover, #play:focus-visible { background: #ffa347; } .film video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: #000; border: 1px solid var(--line); border-radius: 12px; }
 figcaption { margin-top: 10px; color: var(--soft); font-size: 15px; }
 h2 { margin: 72px 0 20px; font-size: 30px; line-height: 1.2; }
 .steps { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center; }
@@ -34,7 +35,7 @@ ol, ul { margin: 0; padding-left: 1.2em; } li { margin: 0 0 12px; } li::marker {
 .stage { display: flex; align-items: center; gap: 5px; margin-top: 6px; } .stage i { width: 22px; height: 5px; border-radius: 3px; background: #3a3c44; } .stage i.on { background: var(--hot); } .stage span { margin-left: 6px; font-size: 14px; color: var(--soft); }
 footer { margin-top: 72px; padding-top: 24px; border-top: 1px solid var(--line); color: var(--soft); font-size: 14px; }
 a { color: var(--hot); }
-@media (max-width: 760px) { .top { grid-template-columns: 1fr; padding-top: 40px; } .top img { width: 112px; height: 112px; } h1 { font-size: 42px; } .steps, .does { grid-template-columns: 1fr; } .get + span { display: block; margin: 12px 0 0; } h2 { margin-top: 52px; } }
+@media (max-width: 760px) { #play { width: 60px; height: 60px; margin: -44px 0 0 -30px; } #play svg { width: 30px; height: 30px; } .top { grid-template-columns: 1fr; padding-top: 40px; } .top img { width: 112px; height: 112px; } h1 { font-size: 42px; } .steps, .does { grid-template-columns: 1fr; } .get + span { display: block; margin: 12px 0 0; } h2 { margin-top: 52px; } }
 </style>
 </head>
 <body>
@@ -44,9 +45,10 @@ a { color: var(--hot); }
     <div>
       <h1>PixelGarage</h1>
       <p class="lead">A picture editor for Windows that turns your art into FiveM textures. Paint on the flat picture or right on the 3D model, see it in 3D without a server, then put it in the game file with one button.</p>
-      <a class="get" href="https://github.com/bowhunter-bit/PixelGarage/releases/latest/download/PixelGarage-Setup.exe">Download for Windows</a><span>Free to try. Windows 10 or 11, 64-bit. About 2 MB.</span>
+      <a class="get" href="https://github.com/bowhunter-bit/PixelGarage/releases/latest/download/PixelGarage-Setup.exe">Download for Windows</a><span>Free to try. Windows 10 or 11, 64-bit. About 3.5 MB.</span>
     </div>
   </header>
+  <figure class="film"><div><video src="demo.mp4" poster="demo.jpg" width="1600" height="900" controls playsinline preload="metadata" aria-label="A shirt is painted in PixelGarage and put in the game file, in 30 seconds"></video><button type="button" id="play" hidden aria-label="Play the video"><svg viewBox="0 0 24 24" width="44" height="44" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></button></div><figcaption>From an empty shirt to a file for FiveM, in 30 seconds. Has sound.</figcaption></figure>
   <figure><img src="editor.png" width="1600" height="900" alt="The editor with a shirt texture on the left and the same shirt in 3D on the right"><figcaption>The flat texture on the left, the same texture on a practice shirt in 3D on the right.</figcaption></figure>
 
   <section class="soon" id="soon">
@@ -104,6 +106,8 @@ a { color: var(--hot); }
   <footer>Your files stay on your PC. Questions and bug reports: <a href="https://github.com/bowhunter-bit/PixelGarage/issues">Issues on GitHub</a>.<br>Original software, not made by, endorsed by or affiliated with Adobe, Rockstar Games / Take-Two or Cfx.re. Those names only say which files it works with.</footer>
 </main>
 <script>
+/* The big play button: shown until the video starts. */
+{ const v = document.querySelector('.film video'), b = document.getElementById('play'); b.hidden = false; b.onclick = () => { v.play(); v.focus(); }; v.addEventListener('play', () => { b.hidden = true; }); }
 /* The list above is the one this page was made with. soon.json holds the newest; it goes in as plain text. */
 fetch('soon.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(o => {
   const names = ['On paper', 'Being built', 'Being tested', 'Almost ready'], el = (t, s, c) => { const e = document.createElement(t); if (s) e.textContent = s; if (c) e.className = c; return e; }, day = o && new Date(o.day + 'T12:00:00');
