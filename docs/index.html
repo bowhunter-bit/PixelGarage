@@ -28,6 +28,10 @@ h2 { margin: 72px 0 20px; font-size: 30px; line-height: 1.2; }
 ol, ul { margin: 0; padding-left: 1.2em; } li { margin: 0 0 12px; } li::marker { color: var(--hot); font-weight: 700; }
 .warn { margin-top: 20px; padding: 16px 20px; border-radius: 10px; background: var(--card); border: 1px solid var(--line); font-size: 16px; }
 .does { display: grid; grid-template-columns: 1fr 1fr; gap: 12px 48px; } .does p { margin: 0; padding: 14px 0; border-top: 1px solid var(--line); color: var(--soft); } .does b { display: block; color: var(--text); font-size: 18px; }
+.soon { margin-top: 56px; } .soon h2 { margin: 0 0 6px; } .soon > p { margin: 0 0 20px; color: var(--soft); } .soon ul { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 16px; }
+.soon li { margin: 0; padding: 20px; border: 1px dashed #4a4d56; border-radius: 12px; background: var(--card); display: flex; flex-direction: column; gap: 8px; } .soon li b { font-size: 18px; line-height: 1.3; } .soon li p { margin: 0; flex: 1; color: var(--soft); font-size: 16px; line-height: 1.5; }
+.soon .new { margin: 18px 0 0; } .soon .new b { color: var(--text); margin-right: 8px; } .soon .new span span { display: inline-block; margin: 0 18px 4px 0; } .soon .new i { font-style: normal; color: var(--hot); font-size: 14px; margin-left: 4px; }
+.stage { display: flex; align-items: center; gap: 5px; margin-top: 6px; } .stage i { width: 22px; height: 5px; border-radius: 3px; background: #3a3c44; } .stage i.on { background: var(--hot); } .stage span { margin-left: 6px; font-size: 14px; color: var(--soft); }
 footer { margin-top: 72px; padding-top: 24px; border-top: 1px solid var(--line); color: var(--soft); font-size: 14px; }
 a { color: var(--hot); }
 @media (max-width: 760px) { .top { grid-template-columns: 1fr; padding-top: 40px; } .top img { width: 112px; height: 112px; } h1 { font-size: 42px; } .steps, .does { grid-template-columns: 1fr; } .get + span { display: block; margin: 12px 0 0; } h2 { margin-top: 52px; } }
@@ -44,6 +48,18 @@ a { color: var(--hot); }
     </div>
   </header>
   <figure><img src="editor.png" width="1600" height="900" alt="The editor with a shirt texture on the left and the same shirt in 3D on the right"><figcaption>The flat texture on the left, the same texture on a practice shirt in 3D on the right.</figcaption></figure>
+
+  <section class="soon" id="soon">
+    <h2>In the works</h2>
+    <p><span id="soon-note">What is being worked on right now, and what comes after it.</span> <span id="soon-day">Updated January 1.</span></p>
+    <ul id="soon-list">
+      <li><b>Every model, one click away</b><p>Shirts, cars, bikes, signs: all the ones on your PC, sorted, with a picture of each. Type "shirt" and pick.</p><div class="stage"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><span>Being tested</span></div></li>
+      <li><b>A 3D view with real light</b><p>Soft shadows, real folds. Your shirt is about to look like a shirt.</p><div class="stage"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><span>Being tested</span></div></li>
+      <li><b>Four walls and a door</b><p>Today you paint what hangs on the wall. What if you could build the wall?</p><div class="stage"><i class="on"></i><i class="on"></i><i></i><i></i><span>Being built</span></div></li>
+      <li><b>Shapes of your own</b><p>Not just new paint on an old model.</p><div class="stage"><i class="on"></i><i></i><i></i><i></i><span>On paper</span></div></li>
+    </ul>
+    <p class="new"><b>Just added</b> <span id="soon-new"><span>Finds your game files for you <i>1.10.0</i></span> <span>Try &quot;Put it in the game&quot; for free <i>1.10.0</i></span> <span>Keeps itself up to date <i>1.10.0</i></span></span></p>
+  </section>
 
   <h2>Free to try, also in the game</h2>
   <div class="does">
@@ -89,5 +105,15 @@ a { color: var(--hot); }
 
   <footer>Your files stay on your PC. Questions and bug reports: <a href="https://github.com/bowhunter-bit/PixelGarage/issues">Issues on GitHub</a>.<br>Original software, not made by, endorsed by or affiliated with Adobe, Rockstar Games / Take-Two or Cfx.re. Those names only say which files it works with.</footer>
 </main>
+<script>
+/* The list above is the one this page was made with. soon.json holds the newest; it goes in as plain text. */
+fetch('soon.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(o => {
+  const names = ['On paper', 'Being built', 'Being tested', 'Almost ready'], el = (t, s, c) => { const e = document.createElement(t); if (s) e.textContent = s; if (c) e.className = c; return e; }, day = o && new Date(o.day + 'T12:00:00');
+  if (!o || isNaN(day) || !Array.isArray(o.list)) return; const good = o.list.filter(x => x && x.title && x.hint).slice(0, 6); if (!good.length) return;
+  document.getElementById('soon-note').textContent = o.note || ''; document.getElementById('soon-day').textContent = 'Updated ' + day.toLocaleDateString('en-US', { month: 'long', day: 'numeric' }) + '.';
+  document.getElementById('soon-list').replaceChildren(...good.map(x => { const li = el('li'), n = Math.min(3, Math.max(0, x.stage | 0)), s = el('div', '', 'stage'); names.forEach((_, i) => s.append(el('i', '', i <= n ? 'on' : ''))); s.append(el('span', names[n])); li.append(el('b', String(x.title)), el('p', String(x.hint)), s); return li; }));
+  const fresh = (Array.isArray(o.new) ? o.new : []).filter(x => x && x.title).slice(0, 4); if (fresh.length) document.getElementById('soon-new').replaceChildren(...fresh.map(x => { const s = el('span', String(x.title) + ' '); s.append(el('i', String(x.version || ''))); return s; }));
+}).catch(() => {});
+</script>
 </body>
 </html>
