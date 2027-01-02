@@ -3,29 +3,23 @@
   "note": "What is being worked on right now, and what comes after it.",
   "new": [
     {
+      "title": "Every model, one click away",
+      "version": "1.11.0"
+    },
+    {
+      "title": "A 3D view with real light",
+      "version": "1.11.0"
+    },
+    {
       "title": "Finds your game files for you",
       "version": "1.10.0"
     },
     {
       "title": "Try \"Put it in the game\" for free",
       "version": "1.10.0"
-    },
-    {
-      "title": "Keeps itself up to date",
-      "version": "1.10.0"
     }
   ],
   "list": [
-    {
-      "title": "Every model, one click away",
-      "hint": "Shirts, cars, bikes, signs: all the ones on your PC, sorted, with a picture of each. Type \"shirt\" and pick.",
-      "stage": 2
-    },
-    {
-      "title": "A 3D view with real light",
-      "hint": "Soft shadows, real folds. Your shirt is about to look like a shirt.",
-      "stage": 2
-    },
     {
       "title": "Four walls and a door",
       "hint": "Today you paint what hangs on the wall. What if you could build the wall?",
